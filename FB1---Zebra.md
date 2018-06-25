@@ -1,4 +1,4 @@
-# Kontakte
+## Kontakte
 > **Zebra RMA Support, Anfragen, Anträge**  
 > Email: emea.ccc@zebra.com
 
