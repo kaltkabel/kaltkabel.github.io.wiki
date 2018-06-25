@@ -20,7 +20,7 @@ L-3   -> (POSTEK)        PN: TX2              wird hier repariert (aber wie?)
 L-42D -> (Bixolon)       PN: SLP-DX420        RMA bei Bixolon
 L-42DT-> (Bixolon)       PN: SLP-TX420        RMA bei Bixolon
 L-42T -> (Bixolon)       PN: SLP-TX400        RMA bei Bixolon
-C-1   -> (Pointman)      PN: TP-9100          wird hier repariert / Restposten Ersatzteile
+C-1   -> (Pointman)      PN: TP-9100          wird hier repariert
 M-20i -> (Bixolon)       PN: SPP-R200IIIiK    RMA bei Bixolon
 Wenn nicht mehr in der Garantie, dann hier reparieren oder austauschen!
 ```
