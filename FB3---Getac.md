@@ -1,4 +1,4 @@
-# Kontakt
+## Kontakte
 > **Technischer Support DE**  
 > Email: GetacSupport_DE@getac.com 
 
@@ -16,13 +16,13 @@
 > **Probleme bei KVA**  
 > Email: GUK.CustomerCare@getac.com
 
-# RMA
+## RMA
 > **RMA DE:** http://de.getac.com/support/RMA.html  
 > **RMA UK:** http://tpm.getacuk.com/WEB/  
 > Account: `JarltechTechnik`  
 > Passwort: `Technik01`
 
-# Links
+## Links
 > **Downloads (Handbücher, Software, etc.)**  
 > http://de.getac.com/support/support.html
 
