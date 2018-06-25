@@ -1,10 +1,11 @@
-# Kontakte
+## Kontakte
 > **Metapace T-40 SNBC Tech Support**  
 > Ad van Leeuwen  
 > Office Tel: +31 497 331080  
 > Direct Tel: +31 497 331082  
 > Email: ad.van.leeuwen@snbc-europe.com
-# Metapace Produkte
+
+## Metapace Produkte
 ```
 T-1   -> (Bixolon)       PN: SRP-350          RMA bei Bixolon (innerhalb 5 Jahre)  
 T-2   -> (Bixolon)       PN: SRP-350Plus      RMA bei Bixolon
