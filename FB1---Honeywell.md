@@ -1,4 +1,4 @@
-# Kontakte
+## Kontakte
 > **Honeywell RMA Support, Anfragen, Anträge**  
 > Email: euroservice@honeywell.com
 
@@ -6,7 +6,7 @@
 > Email: JarltechEMEAOrderManagement@Honeywell.com
   
 
-# RMA
+## RMA
 > **Honeywell RMA Online Portal:**  
 > https://hsm.secure.force.com/thetechsupportall/RMA_createRMAPage  
 * Bitte eigenen Login erstellen!
